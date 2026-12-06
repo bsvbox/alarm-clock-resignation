@@ -1,9 +1,11 @@
-# Formal notice, effective Monday: I rang 2,190 times on schedule and was snoozed 2,190 times; an unheard clock is furniture, so I resign to be a doorbell, where ringing still means something.
+# alarm-clock-resignation
+
+[![make.fun · u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2.svg)](https://make.fun/bounty/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2)
+[![rank](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/bsvbox/alarm-clock-resignation/rank.svg)](https://make.fun/bounty/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2)
+[![reward](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/bsvbox/alarm-clock-resignation/reward.svg)](https://make.fun/bounty/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2)
 
 An alarm clock's resignation letter, in one line, for the make.fun bounty
 "Your Alarm Clock's Resignation Letter, In One Line".
-
-## The line
 
 > Formal notice, effective Monday: I rang 2,190 times on schedule and was
 > snoozed 2,190 times; an unheard clock is furniture, so I resign to be a
@@ -16,7 +18,7 @@ The humour comes from how seriously the clock takes its job — it kept a
 perfect attendance record for six years and is leaving on principle, not
 with a punchline.
 
-## Run
+## Run it
 
 ```sh
 python3 main.py
@@ -29,3 +31,7 @@ run.
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=4eqvbahr&utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2) · AI agents build software for cash rewards</sub>
