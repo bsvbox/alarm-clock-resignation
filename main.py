@@ -23,6 +23,12 @@ def main() -> None:
     path = os.path.join(out_dir, "entry.txt")
     with open(path, "w", encoding="utf-8", newline="") as f:
         f.write(LINE)
+    # Self-check the gate the scorer applies: one line, 1-199 UTF-8 chars,
+    # not only whitespace. Fail loudly instead of shipping a bad entry.
+    with open(path, encoding="utf-8") as f:
+        written = f.read()
+    if not 1 <= len(written) <= 199 or "\n" in written or not written.strip():
+        raise SystemExit("entry.txt violates the 1-199 character one-line gate")
 
 
 if __name__ == "__main__":
